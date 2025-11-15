@@ -1,0 +1,29 @@
+<app-navbar></app-navbar>
+<div class="container my-5">
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div *ngFor="let usuario of usuarios" class="col tarjeta-3d-contenedor">
+            <div class="tarjeta-3d  tarjeta-voltear">
+                <div class="card h-100 shadow">
+                    <div class="card-body text-center">
+                        <img src="/assets/INGelvis.png" alt="img" style="width: 75%;">
+                        <h5 class="card-title">{{usuario.nombre}}</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">{{usuario.profesion}}</h6>
+                        <p class="card-text">{{usuario.descripcion}}</p>
+                        <button class="btn btn-primarymt-3" (click)="mostrarDatos(usuario)">Mostrar Datos</button>
+                        <div *ngIf="mostrarRedesSociales && usuario.redes && usuario.redes.length > 0">
+                            <h5>Redes Sociales</h5>
+                            <div *ngFor="let red of usuario.redes">
+                                <a href="{{red.link}}" style="color: blue">
+                                    <i class="{{red.icono}}"></i> {{red.nombre}}
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button class="btn btn-secondary mt-4" (click)="mostrarRedesSociales = !mostrarRedesSociales">
+        {{mostrarRedesSociales ? 'Hide' : 'Show'}} Redes Sociales</button>
+</div>
+<app-footer></app-footer>

@@ -1,0 +1,14 @@
+.hero-section {
+  background-image: url('/assets/fondoHalo.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  padding: 60px 0;
+}
+.btn-outline-light:hover{
+    background-color: #A3B082;
+    color: white;
+}
+.nav-link:hover{
+    color: #ffffff;
+}

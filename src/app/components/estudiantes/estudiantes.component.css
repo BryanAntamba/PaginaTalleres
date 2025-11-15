@@ -1,0 +1,108 @@
+/* Fondo con imagen para la sección de estudiantes */
+.hero-section {
+  background-image: url('/assets/fondoestudiante.webp');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  padding: 60px 0;
+
+  /* Efecto para oscurecer un poco el fondo */
+  background-color: rgba(0, 0, 0, 0.5);
+  background-blend-mode: darken;
+
+  /* Centrado del contenido */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Título centrado y blanco */
+.titulo-estudiantes,
+h2 {
+  color: white !important;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Contador debajo centrado y blanco */
+.hero-section h5 {
+  color: white;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* Fondo visual de tabla y filas */
+tbody,
+tr,
+td {
+  background-color: rgb(82, 82, 82);
+  color: white;
+}
+
+/* Encabezados tabla */
+table,
+thead,
+tr,
+th {
+  background-color: #212529;
+  color: white;
+}
+
+/* ICONO PRIMARIO */
+.text-primary {
+  color: black !important;
+}
+
+/* Estilo del botón */
+.btn-primary {
+  background-color: #2A4536;
+  border-radius: 20px;
+  color: white;
+  border-color: #2A4536;
+  padding: 6px 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #a3b082;
+  border-color: #a3b082;
+}
+
+/* Alinear verticalmente */
+td.text-center {
+  vertical-align: middle;
+}
+/* ---RESPONSIVE PARA CELULARES --- */
+@media (max-width: 768px) {
+  /* Reducir padding del contenedor */
+  .hero-section {
+    padding: 20px 10px;
+  }
+  /* Ajustar tamaño del título */
+  .titulo-estudiantes {
+    font-size: 1.5rem;
+  }
+  /* Hacer que las celdas tengan texto más pequeño */
+  table td,
+  table th {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+  /* Hacer botón más pequeño en móviles */
+  .btn-primary {
+    padding: 4px 10px;
+    font-size: 0.75rem;
+  }
+}
+/* ---Pantallas muy pequeñas (menos de 450px) --- */
+@media (max-width: 450px) {
+  table td,
+  table th {
+    font-size: 0.75rem;
+  }
+
+  .titulo-estudiantes {
+    font-size: 1.3rem;
+  }
+}

@@ -1,0 +1,67 @@
+.hero-section {
+  background-image: url('/assets/fondoHalo.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  padding: 60px 0;
+}
+.btn-outline-light:hover{
+    background-color: #A3B082;
+    color: white;
+}
+.nav-link:hover{
+    color: #ffffff;
+}
+.btn-primary{
+    background-color: #2a4536;
+    border-color: #2a4536;
+    color: white;
+}
+.btn-primary:hover{
+    background-color: #A3B082;
+    border-color: #A3B082;
+    color: white;
+}
+#about{
+    background-color: #cecece;
+}
+.about-section h2 {
+  font-size: 2rem;
+}
+
+.about-section img {
+  max-width: 50%;
+  height: auto;
+}
+
+.about-section p {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.hero-section .container {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.carousel-item {
+  height: 650px; 
+  object-fit: cover; 
+}
+
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  .hero-section p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section h2 {
+    font-size: 1.5rem;
+  }
+  .about-section p {
+    font-size: 1rem;
+  }
+}

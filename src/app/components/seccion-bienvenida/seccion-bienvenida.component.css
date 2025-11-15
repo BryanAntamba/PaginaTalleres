@@ -1,0 +1,28 @@
+.hero-section {
+  background-image: url('/assets/fondoHalo.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  padding: 60px 0;
+}
+.btn-primary{
+    background-color: #2a4536;
+    border-color: #2a4536;
+    color: white;
+}
+.btn-primary:hover{
+    background-color: #A3B082;
+    border-color: #A3B082;
+    color: white;
+}
+#about{
+    background-color: #cecece;
+}
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  .hero-section p {
+    font-size: 1rem;
+  }
+}
